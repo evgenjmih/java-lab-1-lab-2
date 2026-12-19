@@ -1,0 +1,27 @@
+
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai-orders
+
+  ai:
+    gigachat:
+      base-url: https://api.giga.chat/v1/
+
+
+      auth:
+        scope: GIGACHAT_API_PERS
+        bearer:
+          api-key: ${GIGACHAT_API_KEY}
+
+
+      chat:
+        options:
+          model: GigaChat-2
+          temperature: 0.0
+
+logging:
+  level:
+    ru.student.orders: INFO
